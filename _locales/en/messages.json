@@ -1,0 +1,10 @@
+{
+  "appName": {
+    "message": "Word Counter — Side Panel",
+    "description": "Extension name shown in the store and toolbar."
+  },
+  "appDesc": {
+    "message": "Count words, characters, sentences & keyword density in any language — as you type or on selected text.",
+    "description": "Extension description (max 132 chars)."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "appName": {
+    "message": "عدّاد الكلمات — اللوحة الجانبية",
+    "description": "Extension name shown in the store and toolbar."
+  },
+  "appDesc": {
+    "message": "عُدّ الكلمات والأحرف والجُمل وكثافة الكلمات المفتاحية بأي لغة — أثناء الكتابة أو على النص المحدد.",
+    "description": "Extension description (max 132 chars)."
+  }
+}

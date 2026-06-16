@@ -1,0 +1,10 @@
+{
+  "appName": {
+    "message": "वर्ड काउंटर — साइड पैनल",
+    "description": "Extension name shown in the store and toolbar."
+  },
+  "appDesc": {
+    "message": "किसी भी भाषा में शब्द, अक्षर, वाक्य और कीवर्ड डेंसिटी गिनें — टाइप करते समय या चयनित टेक्स्ट पर।",
+    "description": "Extension description (max 132 chars)."
+  }
+}

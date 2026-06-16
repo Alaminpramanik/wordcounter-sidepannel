@@ -1,0 +1,10 @@
+{
+  "appName": {
+    "message": "வேர்டு கவுண்டர் — பக்கப் பலகம்",
+    "description": "Extension name shown in the store and toolbar."
+  },
+  "appDesc": {
+    "message": "எந்த மொழியிலும் சொற்கள், எழுத்துகள், வாக்கியங்கள், முக்கியச்சொல் அடர்த்தியைக் கணக்கிடுங்கள் — தட்டச்சிலோ தேர்ந்தெடுத்த உரையிலோ.",
+    "description": "Extension description (max 132 chars)."
+  }
+}

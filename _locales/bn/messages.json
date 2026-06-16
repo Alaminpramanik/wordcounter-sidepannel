@@ -1,0 +1,10 @@
+{
+  "appName": {
+    "message": "ওয়ার্ড কাউন্টার — সাইড প্যানেল",
+    "description": "Extension name shown in the store and toolbar."
+  },
+  "appDesc": {
+    "message": "যেকোনো ভাষায় শব্দ, অক্ষর, বাক্য ও কীওয়ার্ড ডেনসিটি গণনা করুন — টাইপ করার সময় বা সিলেক্ট করা লেখায়।",
+    "description": "Extension description (max 132 chars)."
+  }
+}

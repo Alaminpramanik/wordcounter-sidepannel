@@ -1,0 +1,10 @@
+{
+  "appName": {
+    "message": "Contador de palavras — Painel lateral",
+    "description": "Extension name shown in the store and toolbar."
+  },
+  "appDesc": {
+    "message": "Conte palavras, caracteres, frases e densidade de palavras-chave em qualquer idioma, ao digitar ou em texto selecionado.",
+    "description": "Extension description (max 132 chars)."
+  }
+}

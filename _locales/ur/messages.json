@@ -1,0 +1,10 @@
+{
+  "appName": {
+    "message": "ورڈ کاؤنٹر — سائیڈ پینل",
+    "description": "Extension name shown in the store and toolbar."
+  },
+  "appDesc": {
+    "message": "کسی بھی زبان میں الفاظ، حروف، جملے اور کلیدی الفاظ کی کثافت گنیں — لکھتے وقت یا منتخب متن پر۔",
+    "description": "Extension description (max 132 chars)."
+  }
+}

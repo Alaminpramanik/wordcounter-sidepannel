@@ -1,0 +1,10 @@
+{
+  "appName": {
+    "message": "字数统计 — 侧边栏",
+    "description": "Extension name shown in the store and toolbar."
+  },
+  "appDesc": {
+    "message": "用任何语言统计字数、字符、句子和关键词密度——边输入边统计，或统计选中的文本。",
+    "description": "Extension description (max 132 chars)."
+  }
+}

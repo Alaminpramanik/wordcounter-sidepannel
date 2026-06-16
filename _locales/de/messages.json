@@ -1,0 +1,10 @@
+{
+  "appName": {
+    "message": "Wortzähler — Seitenleiste",
+    "description": "Extension name shown in the store and toolbar."
+  },
+  "appDesc": {
+    "message": "Zähle Wörter, Zeichen, Sätze und Keyword-Dichte in jeder Sprache – beim Tippen oder für markierten Text.",
+    "description": "Extension description (max 132 chars)."
+  }
+}

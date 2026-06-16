@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Word Counter</title>
+    <link rel="stylesheet" href="sidepanel.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <button id="stats-toggle" class="title-btn" title="Show / hide stats">
+        <span class="stats-caret">▾</span> Word Counter
+      </button>
+      <button id="theme-toggle" class="icon-btn" title="Toggle theme">🌙</button>
+    </header>
+
+    <div id="stats-wrap">
+    <section class="stats">
+      <div class="stat primary">
+        <span class="num" id="words">0</span>
+        <span class="label">Words</span>
+      </div>
+      <div class="stat primary">
+        <span class="num" id="chars">0</span>
+        <span class="label">Characters</span>
+      </div>
+      <div class="stat">
+        <span class="num" id="chars-no-space">0</span>
+        <span class="label">Chars (no space)</span>
+      </div>
+      <div class="stat">
+        <span class="num" id="sentences">0</span>
+        <span class="label">Sentences</span>
+      </div>
+      <div class="stat">
+        <span class="num" id="paragraphs">0</span>
+        <span class="label">Paragraphs</span>
+      </div>
+      <div class="stat">
+        <span class="num" id="lines">0</span>
+        <span class="label">Lines</span>
+      </div>
+    </section>
+
+    <section class="times">
+      <div class="time">⏱️ Reading: <span id="reading-time">0s</span></div>
+      <div class="time">🗣️ Speaking: <span id="speaking-time">0s</span></div>
+    </section>
+    </div>
+
+    <div class="toolbar">
+      <button id="page-btn" class="btn">Count this page</button>
+      <button id="paste-btn" class="btn">Paste</button>
+      <button id="copy-btn" class="btn">Copy</button>
+      <button id="save-btn" class="btn">Save</button>
+      <button id="clear-btn" class="btn danger">Clear</button>
+    </div>
+
+    <section class="kd collapsed" id="saved">
+      <div class="kd-head">
+        <button id="saved-toggle" class="kd-title" title="Show / hide">
+          <span class="kd-caret">▾</span> Saved
+        </button>
+        <span class="saved-count" id="saved-count"></span>
+      </div>
+      <ul class="kd-list" id="saved-list"></ul>
+    </section>
+
+    <section class="kd collapsed" id="kd">
+      <div class="kd-head">
+        <button id="kd-toggle" class="kd-title" title="Show / hide">
+          <span class="kd-caret">▾</span> Keyword Density
+        </button>
+        <div class="kd-tabs">
+          <button class="kd-tab active" data-n="1">x1</button>
+          <button class="kd-tab" data-n="2">x2</button>
+          <button class="kd-tab" data-n="3">x3</button>
+        </div>
+      </div>
+      <ul class="kd-list" id="kd-list"></ul>
+    </section>
+
+    <textarea
+      id="input"
+      placeholder="Type or paste text here — or select text on any web page…"
+      spellcheck="false"
+    ></textarea>
+
+    <footer class="hint">
+      Tip: select text on a page, or right-click → “Count selected text”.
+    </footer>
+
+    <script src="sidepanel.js"></script>
+  </body>
+</html>

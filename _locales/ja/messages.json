@@ -1,0 +1,10 @@
+{
+  "appName": {
+    "message": "ワードカウンター — サイドパネル",
+    "description": "Extension name shown in the store and toolbar."
+  },
+  "appDesc": {
+    "message": "あらゆる言語で単語・文字・文・キーワード密度をカウント。入力中でも、選択したテキストでも。",
+    "description": "Extension description (max 132 chars)."
+  }
+}
